@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    
+    <bean id = "emp1" class = "springbasiccore.model.Employee">
+    
+    <property name="empid" value="1234" />
+    <property name="name" value="ALice" />
+    <property name="dept" value="Quality" />
+    </bean>
+    
+    <bean id = "emp2" class = "springbasiccore.model.Employee">
+    
+    <property name="empid" value="1234" />
+    <property name="name" value="ALice" />
+    <property name="dept" value="Quality" />
+    </bean>
+    
+    <bean id = "book" class = "springbasiccore.model.Book">
+    <property name="isbn" value="456789" />
+    <property name="author" value="John Doe" />
+    <property name="name" value="DevOps Programming" />
+    </bean>
+
+</beans>

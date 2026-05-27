@@ -1,0 +1,31 @@
+package com.example.demo.dto;
+
+public class CommentsDto {
+
+    private int commentid; // Match "commentid" from JSON
+    private String comment;
+    private String commenter;
+    private int postid;    // Match "postid" from JSON
+
+    public CommentsDto() {}
+
+    public CommentsDto(int commentid, String comment, String commenter, int postid) {
+        this.commentid = commentid;
+        this.comment = comment;
+        this.commenter = commenter;
+        this.postid = postid;
+    }
+
+    // Update getters and setters to match lowercase 'i'
+    public int getCommentid() { return commentid; }
+    public void setCommentid(int commentid) { this.commentid = commentid; }
+
+    public String getComment() { return comment; }
+    public void setComment(String comment) { this.comment = comment; }
+
+    public String getCommenter() { return commenter; }
+    public void setCommenter(String commenter) { this.commenter = commenter; }
+
+    public int getPostid() { return postid; }
+    public void setPostid(int postid) { this.postid = postid; }
+}

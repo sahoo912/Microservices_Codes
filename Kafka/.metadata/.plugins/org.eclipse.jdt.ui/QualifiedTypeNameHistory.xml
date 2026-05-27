@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="org.springframework.kafka.annotation.EnableKafka"/>
+    <fullyQualifiedTypeName name="com.example.orderservice.dto.OrderEvent"/>
+    <fullyQualifiedTypeName name="com.example.streams.model.OrderEvents"/>
+</qualifiedTypeNameHistroy>

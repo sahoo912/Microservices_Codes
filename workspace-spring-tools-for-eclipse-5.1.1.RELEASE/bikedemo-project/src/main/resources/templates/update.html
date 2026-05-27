@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Update Bike</title>
+</head>
+<body>
+
+<h2>Update Bike Information</h2>
+
+<form action="updatebike" method="post">
+    <table border="1">
+        <tr>
+            <td>Enter Bike ID</td>
+            <td><input type="text" name="bikeid" required /></td>
+        </tr>
+        <tr>
+            <td>Enter New Make</td>
+            <td><input type="text" name="make" required /></td>
+        </tr>
+        <tr>
+            <td>Enter New Model</td>
+            <td><input type="text" name="model" required /></td>
+        </tr>
+    </table>
+    <br>
+    <button type="submit">Update Bike</button>
+</form>
+
+<br>
+<a href="/">Home</a>
+
+</body>
+</html>

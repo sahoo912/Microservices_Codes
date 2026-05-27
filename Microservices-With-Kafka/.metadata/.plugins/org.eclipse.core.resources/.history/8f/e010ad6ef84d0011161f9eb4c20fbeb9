@@ -1,0 +1,17 @@
+package com.example.demo.kafka;
+import com.example.microservices.entity.Comments;
+import java.util.List;
+
+public class CommentResponseEvent {
+	public CommentResponseEvent() {
+		
+	}
+    private Long postid;
+    private List<Comments> comments;
+
+    public Long getPostId() { return postid; }
+    public void setPostId(Long postId) { this.postid = postId; }
+
+    public List<Comments> getComments() { return comments; }
+    public void setComments(List<Comments> comments) { this.comments = comments; }
+}

@@ -1,0 +1,5 @@
+package com.example.auth.swagger;
+
+public class SwaggerConfig {
+
+}

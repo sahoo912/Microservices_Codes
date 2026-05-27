@@ -1,0 +1,43 @@
+server:
+  port: 8765
+
+spring:
+  application:
+    name: GATEWAY-SERVICE
+
+  cloud:
+    gateway:
+      server:
+        webmvc:
+          routes:
+
+            # ✅ Identity Service (Added)
+            - id: SPRINGS-SECURITY-JWT-DEMO
+              uri: lb://SPRINGS-SECURITY-JWT-DEMO
+              predicates:
+                - Path=/auth/**
+
+            # ✅ Auth Service
+            - id: SPRING-BOOT-JWT-TOKENS-DEMO
+              uri: lb://SPRING-BOOT-JWT-TOKENS-DEMO
+              predicates:
+                - Path=/token-service/**
+
+            # ✅ Posts Service (SECURED)
+            - id: POSTS-SERVICE
+              uri: lb://POSTS-SERVICE
+              predicates:
+                - Path=/api/posts/**
+
+            # ✅ Comments Service (SECURED)
+            - id: COMMENTS-SERVICE
+              uri: lb://COMMENTS-SERVICE
+              predicates:
+                - Path=/api/comments/**
+
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    service-url:
+      defaultZone: http://localhost:8761/eureka/

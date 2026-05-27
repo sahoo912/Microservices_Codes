@@ -1,0 +1,6 @@
+1778493247594	Delete 3 resources
+1778558232730	Delete resource 'inventory-kafka-service'
+1778558240128	Delete resource 'order-kafka-service'
+1778558244346	Delete resource 'payment-kafka-service'
+1778560923710	Rename Java project 'spring-kafka-project'
+1778573816202	Copy Project 'json-subscriber-project'

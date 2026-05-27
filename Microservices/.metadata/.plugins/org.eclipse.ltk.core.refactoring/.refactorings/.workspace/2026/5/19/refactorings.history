@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Delete resource &apos;gateway-auth-service&apos;" deleteContents="false" description="Delete resource &apos;gateway-auth-service&apos;" element1="/gateway-auth-service" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1777865867839"/>&#x0A;<refactoring comment="Delete resource &apos;Identity_Service&apos;" deleteContents="false" description="Delete resource &apos;Identity_Service&apos;" element1="/Identity_Service" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1777868135592"/>
+</session>

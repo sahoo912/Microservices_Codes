@@ -1,0 +1,58 @@
+package com.example.audit.service;
+
+import com.example.audit.entity.Audit;
+import com.example.audit.kafka.AuditEvent;
+import com.example.audit.repository.AuditRepository;
+
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.extension.ExtendWith;
+
+import org.mockito.InjectMocks;
+import org.mockito.Mock;
+import org.mockito.junit.jupiter.MockitoExtension;
+
+import java.time.LocalDateTime;
+
+import static org.mockito.Mockito.*;
+
+@ExtendWith(MockitoExtension.class)
+class AuditConsumerServiceTest {
+
+    @Mock
+    private AuditRepository auditRepository;
+
+    @InjectMocks
+    private AuditConsumerService service;
+
+    // ✅ TEST: SUCCESSFUL EVENT CONSUME
+    @Test
+    void testConsume_Success() {
+
+        // ✅ Create mock event
+        AuditEvent event = new AuditEvent();
+        event.setCustomerId(1L);
+        event.setAction("CREATE");
+        event.setTimestamp(LocalDateTime.now());
+        event.setDetails("Customer created");
+
+        // ✅ Call the method
+        service.consume(event);
+
+        // ✅ Verify repository save called
+        verify(auditRepository, times(1)).save(any(Audit.class));
+    }
+
+    // ✅ TEST: NULL EVENT (OPTIONAL EDGE CASE)
+    @Test
+    void testConsume_NullEvent() {
+
+        try {
+            service.consume(null);
+        } catch (Exception e) {
+            // ignore exception (expected or acceptable)
+        }
+
+        // ✅ Ensure save NOT called
+        verify(auditRepository, never()).save(any(Audit.class));
+    }
+}

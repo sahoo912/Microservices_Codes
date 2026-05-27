@@ -1,0 +1,66 @@
+server:
+  port: 8085
+
+spring:
+  cloud:
+    gateway:
+      mvc:
+        routes:
+
+          - id: auth-service
+            uri: lb://AUTH-SERVICE
+            predicates:
+              - Path=/auth/**
+            filters:
+              - StripPrefix=1
+
+          - id: customer-service
+            uri: lb://CUSTOMER-SERVICE
+            predicates:
+              - Path=/customer/**
+            filters:
+              - StripPrefix=1   # important for swagger
+
+          - id: address-service
+            uri: lb://ADDRESS-SERVICE
+            predicates:
+              - Path=/address/**
+            filters:
+              - StripPrefix=1
+
+          - id: audit-service
+            uri: lb://AUDIT-SERVICE
+            predicates:
+              - Path=/audit/**
+            filters:
+              - StripPrefix=1
+
+
+# ✅ ✅ SWAGGER CONFIGURATION (FIXED FOR YOUR PATHS)
+springdoc:
+  api-docs:
+    enabled: true
+
+  swagger-ui:
+    path: /swagger-ui.html
+
+    urls:
+      # ✅ Gateway (Auth APIs)
+      - name: AUTH-SERVICE
+        url: /auth/v3/api-docs
+
+      # ✅ Customer Service
+      - name: CUSTOMER-SERVICE
+        url: /customer/v3/api-docs
+
+     
+
+      # ✅ Audit Service
+      - name: AUDIT-SERVICE
+        url: /audit/v3/api-docs
+
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka

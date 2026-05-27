@@ -1,0 +1,43 @@
+package com.example.demo.dto;
+
+import com.fasterxml.jackson.annotation.JsonProperty;
+
+public class CommentsDto {
+
+    
+    private String comment;
+    private String commenter;
+    @JsonProperty("commentid")
+    private int commentId;
+
+    @JsonProperty("postid")
+    private int postId;
+    
+    public CommentsDto() {}
+
+    public CommentsDto(int i, String string, String string2, int j) {}
+
+    // CRITICAL: Method must be setPostid (lowercase 'i')
+    public void setPostid(int postid) { 
+        this.postId = postid; 
+    }
+
+    public int getPostid() { 
+        return postId; 
+    }
+
+    // Ensure the same for commentid
+    public void setCommentid(int commentid) { 
+        this.commentId = commentid; 
+    }
+
+    public int getCommentid() { 
+        return commentId; 
+    }
+
+    // Standard getters/setters for other fields
+    public String getComment() { return comment; }
+    public void setComment(String comment) { this.comment = comment; }
+    public String getCommenter() { return commenter; }
+    public void setCommenter(String commenter) { this.commenter = commenter; }
+}

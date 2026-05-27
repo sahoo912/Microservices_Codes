@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;jdbcconnector.DataREad.java&apos; to &apos;DataRead.java&apos;&#x0D;&#x0A;- Original project: &apos;jdbcconnector&apos;&#x0D;&#x0A;- Original element: &apos;jdbcconnector.DataREad.java&apos;&#x0D;&#x0A;- Renamed element: &apos;jdbcconnector.DataRead.java&apos;" description="Rename compilation unit &apos;DataREad.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;jdbcconnector{DataREad.java" name="DataRead.java" references="false" stamp="1776333288657" version="1.0"/>
+</session>

@@ -1,0 +1,33 @@
+package com.example.demo.dto;
+
+public class CommentsDto {
+
+    private int commentid;
+    private String comment;
+    private String commenter;
+    private int postid;
+    
+    // 1. Mandatory Default Constructor
+    public CommentsDto() {}
+
+    // 2. Fixed Parameterized Constructor
+    public CommentsDto(int commentid, String comment, String commenter, int postid) {
+        this.commentid = commentid;
+        this.comment = comment;
+        this.commenter = commenter;
+        this.postid = postid;
+    }
+
+    // 3. Methods MUST match the field names exactly
+    public int getCommentid() { return commentid; }
+    public void setCommentid(int commentid) { this.commentid = commentid; }
+
+    public int getPostid() { return postid; }
+    public void setPostid(int postid) { this.postid = postid; }
+
+    public String getComment() { return comment; }
+    public void setComment(String comment) { this.comment = comment; }
+
+    public String getCommenter() { return commenter; }
+    public void setCommenter(String commenter) { this.commenter = commenter; }
+}

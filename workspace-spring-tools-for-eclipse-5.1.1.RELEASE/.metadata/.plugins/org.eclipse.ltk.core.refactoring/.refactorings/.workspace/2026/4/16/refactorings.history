@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;springcorelearning&apos; to &apos;javaannotationslearning&apos;" description="Rename resource &apos;springcorelearning&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/springcorelearning" name="javaannotationslearning" stamp="1776331524359" updateReferences="true"/>&#x0A;<refactoring comment="Rename resource &apos;springbasiccore&apos; to &apos;javasclassimplementation&apos;" description="Rename resource &apos;springbasiccore&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/springbasiccore" name="javasclassimplementation" stamp="1776331551666" updateReferences="true"/>
+</session>

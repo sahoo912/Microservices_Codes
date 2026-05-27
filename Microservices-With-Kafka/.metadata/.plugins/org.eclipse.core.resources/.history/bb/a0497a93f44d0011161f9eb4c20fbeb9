@@ -1,0 +1,12 @@
+package com.example.demo.kafka;
+
+public class CommentRequestEvent {
+    private Integer postid;
+
+    public Integer getPostId() {
+        return postid;
+    }
+    public void setPostId(Integer postId) {
+        this.postid = postId;
+    }
+}

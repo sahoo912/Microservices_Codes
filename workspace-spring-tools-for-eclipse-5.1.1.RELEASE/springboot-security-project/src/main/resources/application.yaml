@@ -1,0 +1,11 @@
+server:
+  port: 8081
+spring:
+   application:
+      name: springboot-security-project
+   security:
+      user:
+        name: ctsuser
+        password: 123456
+ 
+ 

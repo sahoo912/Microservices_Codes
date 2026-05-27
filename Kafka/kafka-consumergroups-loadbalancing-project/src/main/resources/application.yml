@@ -1,0 +1,16 @@
+spring:
+  kafka:
+    bootstrap-servers: localhost:9092
+ 
+    consumer:
+      group-id: load-balance-group
+      auto-offset-reset: earliest
+ 
+    listener:
+      concurrency: 6   # 🔥 KEY → creates 3 consumers
+ 
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
+server:
+  port: 9096

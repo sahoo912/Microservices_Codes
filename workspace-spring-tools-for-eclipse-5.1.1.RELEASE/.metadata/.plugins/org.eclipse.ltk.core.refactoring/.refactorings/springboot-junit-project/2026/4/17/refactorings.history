@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;com.example.junitproject&apos; to &apos;com.example.junitproject.model&apos;&#x0D;&#x0A;- Original project: &apos;springboot-junit-project&apos;&#x0D;&#x0A;- Original element: &apos;springboot-junit-project/src/main/java/com.example.junitproject&apos;&#x0D;&#x0A;- Renamed element: &apos;springboot-junit-project/src/main/java/com.example.junitproject.model&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;com.example.junitproject&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.example.junitproject" name="com.example.junitproject.model" qualified="false" references="true" stamp="1777023356222" textual="false" version="1.0"/>
+</session>
